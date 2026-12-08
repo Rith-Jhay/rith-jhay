@@ -86,13 +86,11 @@
 | Introduction to Data Engineering | Amazon Web Services (AWS) | 2025 |
 | Machine Learning | Corizo Edutech | 2025 |
 | Machine Learning with Python | freeCodeCamp | 2025 |
-| Data Analysis with Python | freeCodeCamp | — |
+| Data Analysis with Python | freeCodeCamp | 2025 |
 | Data Fundamentals | IBM | 2025 |
-| Problem Solving (Intermediate) | HackerRank | — |
-| SQL (Intermediate) | HackerRank | — |
-| Python (Basic) | HackerRank | — |
-
-<!-- Fill in the missing years, or delete the Year column. Full credential links are on LinkedIn. -->
+| Problem Solving (Intermediate) | HackerRank | 2025 |
+| SQL (Intermediate) | HackerRank | 2025 |
+| Python (Basic) | HackerRank | 2025 |
 
 ---
 
