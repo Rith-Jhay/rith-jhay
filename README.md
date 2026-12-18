@@ -1,12 +1,11 @@
 <h1 align="center">Hi, I'm Rithick Jayaseelan 👋</h1>
 <p align="center">
-  <b>MSc Artificial Intelligence @ University of Leicester</b> · Aspiring ML / AI Engineer · Leicester, UK<br/>
-  I build machine-learning and deep-learning models, then ship them as working web apps.
+  <b>MSc Artificial Intelligence @ University of Leicester</b> · Data & ML Engineer · Leicester, UK<br/>
+  I turn data into clear insights and build machine-learning models, then ship them as working web apps.
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/rithick-jhayseelan-154697259"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:YOUR_EMAIL_HERE"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://www.linkedin.com/in/rithick-jayaseelan-477b77346"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://rithapp.streamlit.app"><img src="https://img.shields.io/badge/Live%20Demo-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live demo"/></a>
 </p>
 
@@ -17,7 +16,7 @@
 - 🎓 **MSc Artificial Intelligence**, University of Leicester (completing May 2027)
 - 💼 Previously **Machine Learning Intern** at Corizo (2025) and **Power BI Project Intern** at WE & Data Ltd (2023)
 - 🔭 Interested in computer vision, NLP and taking models from notebook to production
-- 🤝 **Open to opportunities** as an ML / AI Engineer, Data Scientist or Python / Backend Developer
+- 🤝 **Open to opportunities** as a Data Analyst, Data Scientist, ML / AI Engineer or Python / Backend Developer
 - 📍 Leicester, United Kingdom
 
 ---
