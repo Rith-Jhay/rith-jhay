@@ -84,7 +84,7 @@
 
 | Certification | Issuer | Year |
 |---|---|---|
-| Introduction to Data Engineering | Amazon Web Services (AWS) | 2025 |
+| Introduction to Data Engineering | Amazon Web Services (AWS) and DeepLearning.AI via Coursera | 2025 |
 | Machine Learning | Corizo Edutech | 2025 |
 | Machine Learning with Python | freeCodeCamp | 2025 |
 | Data Analysis with Python | freeCodeCamp | 2025 |
