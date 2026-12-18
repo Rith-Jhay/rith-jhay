@@ -71,11 +71,12 @@
 
 | Project | What it does | Stack |
 |---|---|---|
-| 🛰️ [**Land-Use Classification from Satellite Imagery**](https://github.com/Rith-Jhay/Land-Use-Classification-from-satellite-imagery-using-cnn-and-transfer-learning-techniques-) | Classifies EuroSAT satellite images (~27k images, 10 land-use classes). My custom CNN reached **~93–94% test accuracy**, beating a fine-tuned EfficientNet-B0 (~91%). Led a 5-person team. | Deep learning · CNN · Transfer learning |
-| 🖼️ [**Flask-Integrated CNN for CIFAR-10**](https://github.com/Rith-Jhay/Flask-Integrated-CNN-for-CIFAR-10) | Image classifier trained on CIFAR-10 and served through a Flask web app. | CNN · Flask |
-| 🗣️ [**Text-to-Speech Translator**](https://github.com/Rith-Jhay/Text-to-Speech-App-with-Translator-using-Streamlit) · [live demo](https://rithapp.streamlit.app) | Translate text between languages and hear it spoken back, with automatic clean-up of generated audio. | Streamlit · gTTS · NLP |
-| 🏥 [**Online Appointment Scheduler**](https://github.com/Rith-Jhay/online-appointment-scheduler) | Booking system for a health clinic: patients book appointments online. | Django · SQL |
-| 📈 [**Stock Prediction**](https://github.com/Rith-Jhay/Stock-Prediction) | Predicts stock price movements from historical data. | Python · ML |
+| 🧍 [Person Re-Identification](https://github.com/Rith-Jhay/Person-Re-Identification) | Finds each person across several videos and gives them the same ID, using body and face matching, tracking and clustering. Includes evaluation scripts and tests. | Python · OpenCV · YOLOX · Streamlit |
+| 🛰️ [Land-Use Classification from Satellite Imagery](https://github.com/Rith-Jhay/satellite-land-use-classification) | Classifies EuroSAT satellite images (~27k images, 10 classes). My custom CNN reached 93.5% test accuracy, beating a fine-tuned EfficientNet-B0 (91.3%). Led a 5-person team. | PyTorch · CNN · Transfer learning |
+| 🖼️ [CIFAR-10 Image Classifier](https://github.com/Rith-Jhay/cifar10-image-classifier) | Recognises ten kinds of object with 87.6% test accuracy, exported to ONNX and served in a web app. | PyTorch · ONNX · Streamlit |
+| 📈 [Stock Forecast Lab](https://github.com/Rith-Jhay/stock-forecast-lab) | Forecasts share prices and backtests each model against past data. | Python · statsmodels · Streamlit |
+| 🏥 [Clinic Appointment Scheduler](https://github.com/Rith-Jhay/Clinic-Appointment-Scheduler) | Django app for booking clinic appointments, with private patient accounts and a staff schedule. | Django · SQLite |
+| 🗣️ [Translate & Speak](https://github.com/Rith-Jhay/translate-and-speak) | Translates text into several languages at once, reads it aloud and translates subtitle files. | Streamlit · NLP · Text-to-speech |
 
 ---
 
